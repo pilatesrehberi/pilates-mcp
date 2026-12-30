@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pilatesrehberi/pilates-rehberi",
+  "title": "Pilates Rehberi",
+  "description": "Pilates studios in Türkiye: search, addresses, hours, typical class prices, prepare a request.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.pilatesrehberi.com/mcp",
+  "repository": {
+    "url": "https://github.com/pilatesrehberi/pilates-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.pilatesrehberi.com/mcp"
+    }
+  ]
+}

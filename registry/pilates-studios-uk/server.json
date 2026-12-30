@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pilatesrehberi/pilates-studios-uk",
+  "title": "Pilates Studios UK",
+  "description": "UK pilates studios: search by city, district or postcode, hours, class prices, prepare a request.",
+  "version": "1.0.0",
+  "websiteUrl": "https://pilatesstudios.uk/mcp",
+  "repository": {
+    "url": "https://github.com/pilatesrehberi/pilates-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.pilatesstudios.uk/mcp"
+    }
+  ]
+}
