@@ -1,0 +1,9 @@
+{
+  "name": "pilates-mcp",
+  "version": "1.0.0",
+  "description": "Search Pilates studios, check prices and prepare an enquiry on Pilates Rehberi (Türkiye) and Pilates Studios UK.",
+  "mcpServers": {
+    "pilates-rehberi": { "httpUrl": "https://mcp.pilatesrehberi.com/mcp" },
+    "pilates-studios-uk": { "httpUrl": "https://mcp.pilatesstudios.uk/mcp" }
+  }
+}
